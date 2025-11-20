@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Marychev_laba15", "Marychev_laba15\Marychev_laba15.csproj", "{00FBCF31-3C73-45EC-9632-7CA83875C069}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game animal", "Game animal\Game animal.csproj", "{31A633D3-9AB0-4A9B-AFCD-0BFD7237B795}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00FBCF31-3C73-45EC-9632-7CA83875C069}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{00FBCF31-3C73-45EC-9632-7CA83875C069}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{00FBCF31-3C73-45EC-9632-7CA83875C069}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{00FBCF31-3C73-45EC-9632-7CA83875C069}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31A633D3-9AB0-4A9B-AFCD-0BFD7237B795}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31A633D3-9AB0-4A9B-AFCD-0BFD7237B795}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31A633D3-9AB0-4A9B-AFCD-0BFD7237B795}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31A633D3-9AB0-4A9B-AFCD-0BFD7237B795}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
